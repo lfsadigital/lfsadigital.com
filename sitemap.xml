@@ -64,4 +64,16 @@
     <loc>https://lfsadigital.com/work/case-studies/</loc>
     <lastmod>2026-11-18</lastmod>
   </url>
+  <url>
+    <loc>https://lfsadigital.com/guides/ai-audit-cost-small-business/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lfsadigital.com/guides/is-an-ai-audit-worth-it/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>
