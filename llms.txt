@@ -13,6 +13,12 @@
 - [Is a $1,000 AI audit worth it?](https://lfsadigital.com/guides/is-an-ai-audit-worth-it/)
 - [How to stop chasing clients for documents (accounting firms)](https://lfsadigital.com/guides/stop-chasing-client-documents/)
 - [Best AI automation for a small business: managed, DIY or freelance](https://lfsadigital.com/guides/best-ai-automation-small-business/)
+- [Alternatives to Zapier when you don't want to build or maintain it](https://lfsadigital.com/guides/zapier-alternatives-no-maintenance/)
+
+## Products (AInvictus, LFSA Digital's product line)
+
+- [AInvictus AI Receptionist](https://www.ainvictus.org/): answers calls for home-services businesses (plumbing, HVAC) and sends job requests to Jobber. Verified end to end in a phone test; no paying client yet.
+- [Deal Desk](https://www.ainvictus.org/products/deal-desk/): buyer screening, NDAs and sourced answers to buyer questions for M&A brokers. Working demo with fictional data.
 
 ## Tools and evidence
 

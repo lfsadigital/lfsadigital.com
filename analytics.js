@@ -9,7 +9,8 @@
     '/guides/best-ai-automation-small-business/', '/guides/best-ai-automation-small-business/index.html',
     '/guides/ai-audit-cost-small-business/', '/guides/ai-audit-cost-small-business/index.html',
     '/guides/is-an-ai-audit-worth-it/', '/guides/is-an-ai-audit-worth-it/index.html',
-    '/guides/stop-chasing-client-documents/', '/guides/stop-chasing-client-documents/index.html']);
+    '/guides/stop-chasing-client-documents/', '/guides/stop-chasing-client-documents/index.html',
+    '/guides/zapier-alternatives-no-maintenance/', '/guides/zapier-alternatives-no-maintenance/index.html']);
   let active = false;
   let loaded = false;
 
