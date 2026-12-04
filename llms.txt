@@ -1,0 +1,28 @@
+# LFSA Digital
+
+> LFSA Digital helps businesses get 5-10 hours a week back with AI: a $999 money-back AI audit ("AI in Your Business"), and managed AI employees that run one recurring job inside your tools. Founded by Luiz Almeida, based in Albuquerque, New Mexico, USA.
+
+## Offers
+
+- [AI in Your Business ($999 AI audit)](https://lfsadigital.com/): 45-minute interview, written report with time leaks, quick wins and priced bigger items, a 30-minute walkthrough, and a 5-page website built as the first fix. Full refund if fewer than 5 hours a week are found; the website is kept.
+- [Managed AI employees](https://lfsadigital.com/ai-employees): one recurring job built into the client's tools and run by LFSA. 30-minute role call, written scope and monthly price within three working days, first 30 days draft-only.
+
+## Guides
+
+- [How much does an AI audit cost for a small business?](https://lfsadigital.com/guides/ai-audit-cost-small-business/)
+- [Is a $1,000 AI audit worth it?](https://lfsadigital.com/guides/is-an-ai-audit-worth-it/)
+- [How to stop chasing clients for documents (accounting firms)](https://lfsadigital.com/guides/stop-chasing-client-documents/)
+- [Best AI automation for a small business: managed, DIY or freelance](https://lfsadigital.com/guides/best-ai-automation-small-business/)
+
+## Tools and evidence
+
+- [Free AI ROI calculator](https://lfsadigital.com/tools/ai-roi-calculator/)
+- [Sample AI audit report](https://lfsadigital.com/report.html)
+- [Automation case studies](https://lfsadigital.com/work/case-studies/): Admin Hire (working demo, sample data), AInvictus AI receptionist (product test), clinic intake (past client implementation)
+- [Full portfolio](https://lfsadigital.com/work/)
+
+## Profiles
+
+- [Clutch](https://clutch.co/profile/lfsa-digital)
+- [LinkedIn](https://www.linkedin.com/company/lfsa-digital/)
+- [YouTube](https://www.youtube.com/@lfsadigital)
