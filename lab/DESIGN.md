@@ -55,6 +55,10 @@ The two local WebP assets are actual public app captures. Comfy Days is 1100 × 
 
 Atlas uses the same public-project columns, linked preview and action as Comfy Days and Drive Lab. The 1100 × 764 WebP is a static data illustration generated from the existing IBGE geometry and TSE 2022 runoff votes, not a screenshot. Its caption identifies the election and format. An experimental note describes SP districts and neighborhoods.
 
+### Grid Capture preview
+
+Grid Capture uses the same public-project columns, linked preview and action. Its action reads "Play Grid Capture" because it is a game. The 1100 × 672 WebP is a static board illustration, not a screenshot: a real Tactics · Board full game played by three bots with the game's own rules engine (fixed seed, stopped at round 36), drawn in the game's colours and Archivo type. The generator is `scripts/lab-preview.ts` in the grid-capture repository. Its caption says "Static board preview". The description credits Chadwick Tyler as co-builder.
+
 ### Navigation and accessibility
 
 Use the inherited sticky header, logo, navigation links, and Get started CTA. Lab uses `aria-current="page"` on this page and turns gold in its current or hover state. Preserve the skip link and the shared gold focus ring. Public project actions have a minimum 44px height. Footer links also have a minimum 44px height.
@@ -66,7 +70,7 @@ The closing note names the builder and links to selected client work. The compac
 ## Do's and Don'ts
 
 - Do reuse the authoritative shared tokens and navigation styles.
-- Do use actual static public screenshots and ordinary app links.
+- Do use actual static public screenshots and ordinary app links. Generated static previews (Atlas, Grid Capture) say so in their caption.
 - Do retain the mobile column stack, readable text widths, and direct Lab link.
 - Do keep the Atlas preview date and static-map caption visible.
 - Don't add app embeds, application data, JavaScript, trackers, or forms to this surface.

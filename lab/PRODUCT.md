@@ -1,6 +1,6 @@
 # Lab
 
-Personal projects by Luiz Almeida, presented inside the existing LFSA Digital website. Visitors can discover and open Comfy Days, Drive Lab and the public Atlas at https://atlas.lfsadigital.com/. Atlas compares election results and municipal violence rates per 100,000 people. São Paulo districts and neighborhoods remain experimental.
+Personal projects by Luiz Almeida, presented inside the existing LFSA Digital website. Visitors can discover and open Comfy Days, Drive Lab and the public Atlas at https://atlas.lfsadigital.com/. Atlas compares election results and municipal violence rates per 100,000 people. São Paulo districts and neighborhoods remain experimental. Grid Capture, a live multiplayer territory game built with Chadwick Tyler, links to https://grid-capture.lfsalmeida92.workers.dev/ .
 
 ## Stack
 
