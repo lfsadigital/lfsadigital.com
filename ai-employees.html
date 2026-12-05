@@ -104,6 +104,11 @@ nav{position:sticky;top:0;z-index:100;background:rgba(6,22,64,.82);backdrop-filt
 .more-roles[open] summary::after{content:'−'}
 .more-roles[open] summary{border-bottom:1px solid var(--line)}
 .more-roles .rolegrid{margin:0;padding:20px}
+.qa-sec{border-top:1px solid var(--line)}
+.qa-list{display:grid;gap:12px;max-width:820px}
+.qa-list .more-roles{margin-top:0}
+.qa summary h3{font-size:1.02rem;font-weight:700;margin:0}
+.qa p{padding:16px 20px 20px;color:var(--text-2);font-size:.97rem;line-height:1.65;max-width:72ch}
 .project-path{display:grid;grid-template-columns:auto 1fr auto;gap:18px;align-items:center;margin-top:22px;padding:24px;border:1px dashed rgba(255,255,255,.2);border-radius:var(--r-card)}
 .project-path>i{color:var(--blue);font-size:1.25rem}
 .project-path h3{font-size:1.05rem;margin-bottom:4px}
@@ -188,6 +193,46 @@ footer .fnav a:hover{color:var(--text)}
 <link rel="stylesheet" href="/lab-navigation.css?v=20261013">
 <link rel="stylesheet" href="/mobile-card-nav.css">
 <script src="/mobile-card-nav.js" defer></script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "What is a managed AI employee?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "One recurring job, such as checking client documents, sorting an inbox or screening inquiries, built into your existing tools and run by LFSA Digital. Your team approves what goes out."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How does buying work?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Start with a 30-minute call about the job, your tools and the result you expect. Within three working days you get a written scope, permissions and a setup plus monthly price. Nothing is built before you approve the scope."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Will it send messages without my approval?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. For the first 30 days it works in draft-only mode, so you can review quality and time saved. New actions and permissions need your approval."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What if I'm not sure which job to start with?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Start with the $999 AI audit. It maps where your week goes and finds opportunities to reclaim 5–10 hours a week, including jobs worth handing to an AI employee."
+   }
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -211,7 +256,7 @@ footer .fnav a:hover{color:var(--text)}
   <div class="mobile-card-panel" aria-label="Site links">
     <div class="mobile-card-group"><p class="mobile-card-label">Services</p><ul>
       <li><a href="/ai-employees" aria-current="page">AI Employees</a></li>
-      <li><a href="/#how">How the assessment works</a></li>
+      <li><a href="/#how">How the AI audit works</a></li>
       <li><a href="/tools/ai-roi-calculator/">Free AI ROI calculator</a></li>
     </ul></div>
     <div class="mobile-card-group"><p class="mobile-card-label">Explore</p><ul>
@@ -294,7 +339,7 @@ footer .fnav a:hover{color:var(--text)}
       <div class="journey-step"><div class="step-num">4</div><h3>Keep what earns its place</h3><p>Keep it monthly if it earns its place. You approve any expansion.</p></div>
     </div>
     <div class="alternate-path">
-      <p><strong style="color:var(--text)">Not sure which job to choose?</strong> The $999 assessment finds opportunities to reclaim 5–10 hours a week. Five-page website included.</p>
+      <p><strong style="color:var(--text)">Not sure which job to choose?</strong> The $999 AI audit finds opportunities to reclaim 5–10 hours a week. Five-page website included.</p>
       <a href="/">See the $999 audit</a>
     </div>
     <p style="color:var(--text-2);font-size:.95rem;margin-top:22px">Comparing your options? <a href="/guides/best-ai-automation-small-business/">Read the guide to managed roles, DIY tools and freelance builds.</a></p>
@@ -388,6 +433,31 @@ footer .fnav a:hover{color:var(--text)}
       <div class="c"><i class="fa-solid fa-file-lines" aria-hidden="true"></i><div><h3>A weekly operating report</h3><p>Work completed, failures and items needing attention.</p></div></div>
       <div class="c"><i class="fa-solid fa-sliders" aria-hidden="true"></i><div><h3>Expansion by approval</h3><p>New actions and permissions need your approval.</p></div></div>
       <div class="c"><i class="fa-solid fa-user" aria-hidden="true"></i><div><h3>A person behind it</h3><p>We operate it and fix what breaks.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec qa-sec" id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <div class="eyebrow"><span class="line"></span><span class="txt">FAQ</span></div>
+    <h2 class="big" id="faq-title">Questions about managed AI employees</h2>
+    <div class="qa-list">
+      <details class="more-roles qa">
+        <summary><h3>What is a managed AI employee?</h3></summary>
+        <p>One recurring job, such as checking client documents, sorting an inbox or screening inquiries, built into your existing tools and run by LFSA Digital. Your team approves what goes out.</p>
+      </details>
+      <details class="more-roles qa">
+        <summary><h3>How does buying work?</h3></summary>
+        <p>Start with a 30-minute call about the job, your tools and the result you expect. Within three working days you get a written scope, permissions and a setup plus monthly price. Nothing is built before you approve the scope.</p>
+      </details>
+      <details class="more-roles qa">
+        <summary><h3>Will it send messages without my approval?</h3></summary>
+        <p>No. For the first 30 days it works in draft-only mode, so you can review quality and time saved. New actions and permissions need your approval.</p>
+      </details>
+      <details class="more-roles qa">
+        <summary><h3>What if I&rsquo;m not sure which job to start with?</h3></summary>
+        <p>Start with the $999 AI audit. It maps where your week goes and finds opportunities to reclaim 5–10 hours a week, including jobs worth handing to an AI employee. <a href="/">See the $999 AI audit</a>.</p>
+      </details>
     </div>
   </div>
 </section>
