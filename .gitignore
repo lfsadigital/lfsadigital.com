@@ -9,3 +9,4 @@
 
 # Local design review artifacts
 .impeccable/
+.wrangler/
