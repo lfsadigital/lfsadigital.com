@@ -56,7 +56,7 @@
   </url>
   <url>
     <loc>https://lfsadigital.com/guides/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -91,6 +91,12 @@
   <url>
     <loc>https://lfsadigital.com/guides/zapier-alternatives-no-maintenance/</loc>
     <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lfsadigital.com/guides/which-tasks-can-ai-take-over/</loc>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
